@@ -1,0 +1,11 @@
+{
+  "name": "aquaflightz-orchestrator",
+  "displayName": "AquaFlightz Cross-Repo Orchestrator",
+  "version": "1.0.0",
+  "description": "Cross-repo coordinator skills, OData V4 contract parity auditor, and GH-600 evaluation/tuning workflows for AquaFlightz.",
+  "suggestedPrompts": [
+    "Audit OData contract parity between zbackend and frontend",
+    "Plan a new full-stack feature across zbackend and frontend",
+    "Run a GH-600 evaluation and rule-tuning review"
+  ]
+}
