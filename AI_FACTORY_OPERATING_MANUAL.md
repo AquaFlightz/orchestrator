@@ -6,7 +6,7 @@ This manual explains how to operate and evolve the **Antigravity IDE** Software 
 
 ## 1. Workspace Layout & Version Control
 
-Open `orchestrator`, `zbackend`, and `frontend` together in a multi-root workspace (or open `C:\Users\Lenovo\source\repos\AquaFlightz\orchestrator` alongside the sibling repositories) in Antigravity IDE. `AquaFlightz/` itself remains an unversioned container folder with no tracked or untracked agent config files.
+Open `orchestrator`, `zbackend`, and `frontend` together in a multi-root Antigravity IDE workspace using `orchestrator/aquaflightz.code-workspace`. `AquaFlightz/` itself remains an unversioned container folder with no tracked or untracked agent config files.
 
 | Directory | Git Repo | Purpose |
 | :--- | :--- | :--- |

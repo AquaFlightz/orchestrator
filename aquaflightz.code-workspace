@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "name": "orchestrator",
+      "path": "."
+    },
+    {
+      "name": "zbackend",
+      "path": "../zbackend"
+    },
+    {
+      "name": "frontend",
+      "path": "../frontend"
+    }
+  ],
+  "settings": {}
+}
